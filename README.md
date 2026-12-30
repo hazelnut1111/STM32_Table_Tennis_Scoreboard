@@ -430,7 +430,9 @@ Scoreboard_UpdateOLED(2, 1, 0, "PLAYING");
 
 The display was updated successfully after 3 seconds.
 
-[OLED Update Demo](docs/videos/test1.mov)
+
+https://github.com/user-attachments/assets/62ad2919-0ba8-4e29-84da-ff073feece4f
+
 
 ## 5. Seven-Segment Display
 
@@ -568,7 +570,9 @@ while the OLED continued to operate normally.
 
 ![PNP Driver Test](docs/images/SEG_test1.png)
 
-[PNP GPIO Control Demo](docs/videos/SEG_test1.mov)
+
+https://github.com/user-attachments/assets/e33f16bf-678e-435c-898d-13b7ad5e74f3
+
 
 #### Design Considerations
 
@@ -687,8 +691,18 @@ and the OLED continued to work normally.
 
 **Demo Videos**
 
-- [Direct GPIO Drive Test](docs/videos/SEG_test2.mov)
-- [Four-Digit Sequential Test](docs/videos/SEG_test3.mov)
+- [Direct GPIO Drive Test]
+
+
+https://github.com/user-attachments/assets/ed7d0371-213e-4834-a778-3e7be1e9406a
+
+
+- [Four-Digit Sequential Test]
+
+
+https://github.com/user-attachments/assets/00cc4ccc-38f6-4c39-b83e-bf12ad64c9ef
+
+
 
 **Troubleshooting**
 
@@ -782,7 +796,12 @@ main loop without using blocking delays.
 The four-digit display successfully displayed `1234`
 while the OLED displayed the game information.
 
-- [Timer Multiplexing Test](docs/videos/SEG_test4.mov)
+- [Timer Multiplexing Test]
+
+
+https://github.com/user-attachments/assets/1cada86e-2814-45e9-8a8a-82a2bbae2e55
+
+
 
 ### 5.5 Dynamic Score Update
 
@@ -874,7 +893,12 @@ TIM2 continued scanning all four digits.
 The OLED also worked normally
 during the test.
 
-- [Dynamic Score Update Test](docs/videos/Dyn.mov)
+- [Dynamic Score Update Test]
+
+
+https://github.com/user-attachments/assets/e3ddc680-e1de-411a-a322-fd0cc268b0c2
+
+
 
 ## 6. Button Input and EXTI
 
@@ -1089,7 +1113,12 @@ The basic scoreboard now works as expected.
 The next step is to add the actual table tennis
 scoring rules and match logic.
 
-[Demo Video](docs/videos/score_test1.mov)
+[Demo Video]
+
+
+https://github.com/user-attachments/assets/c5586e0e-490f-4890-9b0f-00d611b964b1
+
+
 
 ### 7.2 Scoreboard Module and Match FSM
 
@@ -1612,4 +1641,12 @@ The following video demonstrates the integrated
 scoring system.
 
 **Demo Video**
+
+
+
+
+https://github.com/user-attachments/assets/f7e1f67e-4d1d-4d61-bbdf-cf74e87ce67f
+
+
+
 
