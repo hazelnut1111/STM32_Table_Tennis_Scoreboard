@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build directories
+build/
+cmake-build-*/
+
+# Build output
+*.elf
+*.hex
+*.bin
+*.o
+*.map
+*.obj
+*.d
